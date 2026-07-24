@@ -113,5 +113,3 @@ This expedition will be considered successful when:
 
 Success is measured not by how much code is rewritten, but by how much
 understanding is recovered.
-
-___
