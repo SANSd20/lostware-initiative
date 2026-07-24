@@ -228,3 +228,5 @@ Unlike *abandonware*, Lostware is not defined by its availability or licensing. 
 The Lostware Initiative focuses on recovering that knowledge through careful study, documentation, and restoration rather than replacement.
 
 > **"The code survived. The understanding didn't."**
+
+_____
